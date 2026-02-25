@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #2c3e50;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#ui {
+    padding: 10px;
+    background: #34495e;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+button {
+    padding: 8px 16px;
+    cursor: pointer;
+    background: #7f8c8d;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+button.active {
+    background: #e74c3c;
+}
+
+#info {
+    margin-left: auto;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+canvas {
+    flex-grow: 1;
+    background-color: #27ae60;
+    cursor: crosshair;
+}
